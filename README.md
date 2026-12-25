@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Decorate Samriddhi's Tree!
 
 So... my tree's looking kinda bare. Help a girl out? Hang something cute and leave a lil wish while you're at it.
@@ -35,7 +35,4 @@ Plain HTML, CSS and JavaScript, with Firebase keeping the tree in sync. No build
 
 Made with way too much Christmas spirit. Merry Christmas!
 Heheheheheh!!!!
-=======
-https://guptasamriddhi177.github.io/Decorate-Sam-s-Tree-/
-
->>>>>>> 020aa643dfe4d8655c1832cde3d862f725695f16
+=
