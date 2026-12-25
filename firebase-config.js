@@ -1,5 +1,5 @@
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
+window.TREE_FIREBASE = {
   apiKey: "AIzaSyDVkYYIdYCSd8BNrxRO_OFyMLwR1PeTPHQ",
     authDomain: "decorate-my-tree-b5d66.firebaseapp.com",
       databaseURL: "https://decorate-my-tree-b5d66-default-rtdb.asia-southeast1.firebasedatabase.app",
