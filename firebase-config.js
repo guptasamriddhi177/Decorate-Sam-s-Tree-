@@ -1,11 +1,11 @@
-// Paste your Firebase Web app configuration here. These are public client settings,
-// not a password or service account key.
-window.TREE_FIREBASE = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_AUTH_DOMAIN",
-  databaseURL: "PASTE_DATABASE_URL",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_STORAGE_BUCKET",
-  messagingSenderId: "PASTE_MESSAGING_SENDER_ID",
-  appId: "PASTE_APP_ID"
-};
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDVkYYIdYCSd8BNrxRO_OFyMLwR1PeTPHQ",
+    authDomain: "decorate-my-tree-b5d66.firebaseapp.com",
+      databaseURL: "https://decorate-my-tree-b5d66-default-rtdb.asia-southeast1.firebasedatabase.app",
+        projectId: "decorate-my-tree-b5d66",
+          storageBucket: "decorate-my-tree-b5d66.firebasestorage.app",
+            messagingSenderId: "830306615634",
+              appId: "1:830306615634:web:d132c55a9879adcf007a8b",
+                measurementId: "G-CKGKEY7QS8"
+                };
