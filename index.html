@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#283e31">
+  <meta name="description" content="Hang a little piece of Christmas on Samriddhi's tree.">
+  <title>Decorate Samriddhi's tree!</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./firebase-config.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="wordmark">✦ little christmas corner</span>
+    <span class="season">Merry Christmas!</span>
+  </header>
+  <main>
+    <section class="intro">
+      <span class="eyebrow">from my little corner of the internet</span>
+      <h1>Decorate Samriddhi's <em>tree!</em></h1>
+      <p>It's looking a lil bare. Hang something cute and make it feel like Christmas.</p>
+    </section>
+    <div class="workshop">
+      <section class="tree-section" aria-label="Christmas tree">
+        <div class="polaroid">
+          <div class="tree" id="tree" aria-label="Tree decoration area" tabindex="0">
+            <img class="tree-image" src="./assets/tree.webp" alt="Evergreen Christmas tree against vintage red and green plaid" draggable="false">
+            <div id="lights" aria-hidden="true"></div>
+            <div id="placed"></div>
+            <div id="hint" class="tree-hint">write a wish<br>then hang an ornament!</div>
+          </div>
+          <div class="photo-caption"><span>the tree, so far...</span><span id="count">0 ornaments</span></div>
+        </div>
+      </section>
+      <section class="controls" aria-label="Decorating tools">
+        <div class="connection" id="connection" role="status">Connecting to the shared tree...</div>
+        <section class="wish required-wish">
+          <div><h2>First, a little wish <span class="required-mark">*</span></h2><p>Every ornament needs a wish. Wishes are public — please leave out personal info.</p></div>
+          <label class="sr-only" for="message">Your Christmas wish (required)</label>
+          <textarea id="message" rows="2" maxlength="160" required placeholder="hope your holidays are extra cozy..."></textarea>
+          <div class="wish-footer"><span id="messageCount">0/160</span><span>Required to hang an ornament</span></div>
+        </section>
+        <div class="panel-header">
+          <div><h2>The ornament box</h2><p>Pick one (or drag it onto the tree).</p></div>
+          <span class="sparkle" aria-hidden="true">✧</span>
+        </div>
+        <div class="tabs" aria-label="Ornament collections">
+          <button type="button" class="tab active" data-group="all" aria-pressed="true">All</button>
+          <button type="button" class="tab" data-group="painted" aria-pressed="false">Painted</button>
+          <button type="button" class="tab" data-group="glass" aria-pressed="false">Vintage glass</button>
+        </div>
+        <div class="ornament-grid" id="palette" aria-label="Choose an ornament"></div>
+        <div class="selection-row">
+          <span id="selectionText">Nothing picked yet.</span>
+          <button type="button" id="remove" class="quiet" hidden disabled>Remove selected</button>
+        </div>
+        <section class="wish-display" id="wishDisplay" hidden>
+          <h2>A little Christmas wish</h2>
+          <p id="wishPreview"></p>
+        </section>
+        <div class="tool-row">
+          <button type="button" id="lightsButton" class="tool" aria-pressed="false">✦ Lights off</button>
+          <button type="button" id="ownerLogin" class="tool" disabled>Owner sign in</button>
+          <button type="button" id="ownerLogout" class="tool" hidden>Sign out</button>
+        </div>
+        <button type="button" class="share" id="share">Share the tree <span aria-hidden="true">✦</span></button>
+        <p class="save-note">Everyone decorates the same tree. Tap any ornament to read its wish. Only Samriddhi can remove one.</p>
+        <div id="shareBox" class="share-box" hidden><label for="shareLink">Tree link</label><input id="shareLink" readonly><button type="button" class="tool" id="copyLink">Copy link</button></div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+  <footer>Made for a very merry little Christmas. <span>♡</span></footer>
+  <noscript>Turn on JavaScript to decorate the tree.</noscript>
+</body>
+</html>
