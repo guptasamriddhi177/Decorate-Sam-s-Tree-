@@ -5,6 +5,8 @@ So... my tree's looking kinda bare. Help a girl out? Hang something cute and lea
 
 **[Go decorate it](https://guptasamriddhi177.github.io/Decorate-Sam-s-Tree-/)**
 
+<img width="720" height="949" alt="8d606232-2c62-4900-9b48-da77e734c4c0_thumb" src="https://github.com/user-attachments/assets/a3e65a55-0d75-45f9-be84-e7bb17dd5111" />
+
 ## How it works
 
 1. Write a wish (no wish, no ornament, sorry, those are the rules)
