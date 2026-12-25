@@ -36,7 +36,7 @@ function art(o,mode){
   a.className="art";
   a.style.aspectRatio=w+"/"+h;
   if(mode==="tile"){a.style.height="100%";a.style.width="auto";a.style.flexShrink="1";}
-  a.style.backgroundImage='url("./assets/'+o.file+'")';
+  a.style.backgroundImage='url("./'+o.file+'")';
   a.style.backgroundSize=(o.iw/w*100)+"% "+(o.ih/h*100)+"%";
   a.style.backgroundPosition=(x/(o.iw-w)*100)+"% "+(y/(o.ih-h)*100)+"%";
   a.style.clipPath=o.clip;
