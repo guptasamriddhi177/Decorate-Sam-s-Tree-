@@ -5,7 +5,7 @@ So... my tree's looking kinda bare. Help a girl out? Hang something cute and lea
 
 **[Go decorate it](https://guptasamriddhi177.github.io/Decorate-Sam-s-Tree-/)**
 
-<img width="720" height="949" alt="8d606232-2c62-4900-9b48-da77e734c4c0_thumb" src="https://github.com/user-attachments/assets/a3e65a55-0d75-45f9-be84-e7bb17dd5111" />
+<img width="719" height="1324" alt="c5b9e112-674a-480e-bac5-89008ffc696f_thumb" src="https://github.com/user-attachments/assets/5b500737-77df-4ee2-bca0-c420c634c73d" />
 
 ## How it works
 
