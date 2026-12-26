@@ -93,7 +93,7 @@ function render(){
   }
   $("count").textContent=items.length+" ornament"+(items.length===1?"":"s");
   $("hint").hidden=items.length>0;
-  $("lightsButton").textContent=lights?"✦ Lights on":"✦ Lights off";
+  $("lightsButton").textContent=lights?"Lights on":"Lights off";
   $("lightsButton").setAttribute("aria-pressed",String(lights));
   $("lights").hidden=!lights;selectionRender();
 }
