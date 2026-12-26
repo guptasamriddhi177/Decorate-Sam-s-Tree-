@@ -6,21 +6,17 @@
   <meta name="theme-color" content="#283e31">
   <meta name="description" content="Hang a little piece of Christmas on Samriddhi's tree.">
   <title>Decorate Samriddhi's tree!</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Emilys+Candy&family=Slackey&display=swap">
   <link rel="stylesheet" href="./style.css">
   <script src="./firebase-config.js" defer></script>
   <script src="./script.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <span class="wordmark">✦ little christmas corner</span>
-    <span class="season">Merry Christmas!</span>
-  </header>
   <main>
-    <section class="intro">
-      <span class="eyebrow">from my little corner of the internet</span>
-      <h1>Decorate Samriddhi's <em>tree!</em></h1>
-      <p>It's looking a lil bare. Hang something cute and make it feel like Christmas.</p>
-    </section>
+    <header class="intro">
+      <div class="card"><h1>Decorate Sam’s tree</h1></div>
+    </header>
+    <p class="note">my tree’s looking kinda bare. help a girl out?</p>
     <div class="workshop">
       <section class="tree-section" aria-label="Christmas tree">
         <div class="polaroid">
@@ -30,7 +26,7 @@
             <div id="placed"></div>
             <div id="hint" class="tree-hint">write a wish<br>then hang an ornament!</div>
           </div>
-          <div class="photo-caption"><span>the tree, so far...</span><span id="count">0 ornaments</span></div>
+          <div class="photo-caption"><span>the tree so far</span><span id="count">0 ornaments</span></div>
         </div>
       </section>
       <section class="controls" aria-label="Decorating tools">
@@ -43,7 +39,6 @@
         </section>
         <div class="panel-header">
           <div><h2>The ornament box</h2><p>Pick one (or drag it onto the tree).</p></div>
-          <span class="sparkle" aria-hidden="true">✧</span>
         </div>
         <div class="tabs" aria-label="Ornament collections">
           <button type="button" class="tab active" data-group="all" aria-pressed="true">All</button>
@@ -60,18 +55,18 @@
           <p id="wishPreview"></p>
         </section>
         <div class="tool-row">
-          <button type="button" id="lightsButton" class="tool" aria-pressed="false">✦ Lights off</button>
+          <button type="button" id="lightsButton" class="tool" aria-pressed="false">Lights off</button>
           <button type="button" id="ownerLogin" class="tool" disabled>Owner sign in</button>
           <button type="button" id="ownerLogout" class="tool" hidden>Sign out</button>
         </div>
-        <button type="button" class="share" id="share">Share the tree <span aria-hidden="true">✦</span></button>
+        <button type="button" class="share" id="share">Share the tree</button>
         <p class="save-note">Everyone decorates the same tree. Tap any ornament to read its wish. Only Samriddhi can remove one.</p>
         <div id="shareBox" class="share-box" hidden><label for="shareLink">Tree link</label><input id="shareLink" readonly><button type="button" class="tool" id="copyLink">Copy link</button></div>
         <p class="status" id="status" role="status" aria-live="polite"></p>
       </section>
     </div>
   </main>
-  <footer>Made for a very merry little Christmas. <span>♡</span></footer>
+  <footer>merry christmas! heheheh</footer>
   <noscript>Turn on JavaScript to decorate the tree.</noscript>
 </body>
 </html>
